@@ -7,7 +7,7 @@ Check out my projects & research endeavours in my portfolio [here](https://sn829
 
 - Email: [snakum@uci.edu](mailto:snakum@uci.edu)
 - Resume: [[Last Update: 10/30/26]](https://sn82978.github.io/ShreyaNakumResume.pdf)
-- Current Favorite Song: "brandy new chanel$" by Slayyyter.
+- Current Favorite Song: "Tom Cruise" by Kanye West.
 
 ![Badge](https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2Fsn82978&label=sn82978&icon=github&color=%230a58ca&message=&style=flat&tz=UTC)
 
